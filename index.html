@@ -3,18 +3,21 @@
 <head>
   <meta charset="utf-8">
   <title>DOOM</title>
-  <script src="js-dos.js"></script>
+
+  <!-- js-dos --> 
+  <link rel="stylesheet" href="https://v8.js-dos.com/latest/js-dos.css">
+  <script src="https://v8.js-dos.com/latest/js-dos.js"></script>
+
   <style>
     html, body { margin:0; padding:0; background:black; }
     #dos { width: 100vw; height: 100vh; }
   </style>
 </head>
 <body>
-  <canvas id="dos"></canvas>
+  <div id="dos"></div>
+
   <script>
-    Dos(document.getElementById("dos"), {
-      wdosboxUrl: "js-dos.wasm"
-    }).run("doom.zip");
+    Dos(document.getElementById("dos")).run("doom.zip");
   </script>
 </body>
 </html>
